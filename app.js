@@ -41,7 +41,6 @@
 
   // Profile
   const p = data.profile;
-  document.title = p.name;
   document.getElementById("nav-name").textContent = p.name;
   document.getElementById("profile-name").textContent = p.name;
   document.getElementById("profile-affiliation").textContent = p.affiliation;
@@ -314,7 +313,7 @@
   function closeLightbox() {
     lightbox.classList.remove("is-open");
     lightbox.setAttribute("aria-hidden", "true");
-    lightboxImg.src = "";
+    lightboxImg.removeAttribute("src");
   }
 
   document.getElementById("lightbox-backdrop").addEventListener("click", closeLightbox);

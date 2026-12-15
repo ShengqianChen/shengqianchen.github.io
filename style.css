@@ -128,6 +128,14 @@ a:hover {
   letter-spacing: -0.02em;
 }
 
+.hero-name [lang="zh-Hans"] {
+  margin-left: 0.2em;
+  font-size: 0.65em;
+  font-weight: 500;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
 .hero-affiliation {
   margin: 0;
   font-size: 14.5px;

@@ -3,9 +3,41 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Shengqian Chen</title>
-  <meta name="description" content="Shengqian Chen - Institute of Automation, Chinese Academy of Sciences (CASIA)" />
-  <link rel="stylesheet" href="style.css?v=larger-motto" />
+  <title>Shengqian Chen (陈晟骞) | Robot Learning at CASIA</title>
+  <meta name="description" content="Shengqian Chen (陈晟骞) is a PhD student at the Institute of Automation, Chinese Academy of Sciences (CASIA). His research covers robot learning, locomotion and dexterous manipulation." />
+  <link rel="canonical" href="https://shengqianchen.github.io/" />
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Shengqian Chen (陈晟骞) | Robot Learning at CASIA" />
+  <meta property="og:description" content="Research, publications and projects on robot learning, quadrupedal locomotion and dexterous manipulation." />
+  <meta property="og:url" content="https://shengqianchen.github.io/" />
+  <meta property="og:image" content="https://shengqianchen.github.io/assets/shengqian-chen.jpg" />
+  <meta property="og:image:alt" content="Shengqian Chen (陈晟骞)" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": "https://shengqianchen.github.io/",
+    "mainEntity": {
+      "@type": "Person",
+      "@id": "https://shengqianchen.github.io/#person",
+      "name": "Shengqian Chen",
+      "alternateName": "陈晟骞",
+      "givenName": "Shengqian",
+      "familyName": "Chen",
+      "url": "https://shengqianchen.github.io/",
+      "image": "https://shengqianchen.github.io/assets/shengqian-chen.jpg",
+      "sameAs": ["https://github.com/ShengqianChen"],
+      "jobTitle": "PhD Student",
+      "affiliation": {
+        "@type": "ResearchOrganization",
+        "name": "Institute of Automation, Chinese Academy of Sciences",
+        "alternateName": ["CASIA", "中国科学院自动化研究所"]
+      },
+      "alumniOf": {"@type": "CollegeOrUniversity", "name": "Tianjin University"}
+    }
+  }
+  </script>
+  <link rel="stylesheet" href="style.css?v=bilingual" />
 </head>
 <body>
   <!-- Sticky Minimal Navigation -->
@@ -28,23 +60,19 @@
       <!-- Profile / About -->
       <section id="about" class="hero">
         <div class="hero-text">
-          <h1 class="hero-name" id="profile-name">Shengqian Chen</h1>
-          <p class="hero-affiliation" id="profile-affiliation"></p>
-          <p class="hero-location" id="profile-location"></p>
+          <h1 class="hero-name"><span id="profile-name">Shengqian Chen</span> <span lang="zh-Hans">陈晟骞</span></h1>
+          <p class="hero-affiliation" id="profile-affiliation">Institute of Automation, Chinese Academy of Sciences (CASIA)</p>
+          <p class="hero-location" id="profile-location">Beijing, China</p>
 
-          <div class="hero-bio" id="profile-bio"></div>
-          <p class="hero-motto" id="profile-motto"></p>
+          <div class="hero-bio" id="profile-bio"><p class="">I am a PhD student at CASIA, where I am fortunate to be advised by <a href="https://people.ucas.ac.cn/~zhaodongbin?language=en" target="_blank" rel="noopener noreferrer">Prof. Dongbin Zhao</a>.</p><p class="">I earned my bachelor’s degree in 2026 at Tianjin University, where <a href="https://tns-yuq.github.io/" target="_blank" rel="noopener noreferrer">Prof. Qiang Yu</a> advised my undergraduate research.</p><p class=""><strong>My life’s goal is to achieve true intelligence.</strong> I want to understand how humans and other living organisms learn, reason, and adapt so I can build AI systems that do the same.</p><p class="">If you share this goal, I’d love to work with you, whatever your field. I have no preference about authorship order. What matters to me is what we can learn from each other and whether we can make a breakthrough together on a fundamental problem.</p></div>
+          <p class="hero-motto" id="profile-motto">“知者行之使，行者知之成。”</p>
 
-          <div class="hero-links" id="profile-links"></div>
+          <div class="hero-links" id="profile-links"><a class="hero-link-chip" href="https://github.com/ShengqianChen" target="_blank" rel="noopener noreferrer"><img src="assets/icons/github.svg" width="16" height="16" alt="">GitHub</a>
+          </div>
         </div>
 
         <div class="hero-photo-wrap">
-          <img
-            id="profile-avatar"
-            class="hero-photo"
-            alt="Shengqian Chen"
-            loading="eager"
-          />
+          <img id="profile-avatar" class="hero-photo" alt="Shengqian Chen" loading="eager" src="assets/shengqian-chen.jpg">
         </div>
       </section>
 
@@ -53,16 +81,86 @@
         <div class="section-header">
           <h2>News</h2>
         </div>
-        <ul class="news-list" id="news-list"></ul>
+        <ul class="news-list" id="news-list">
+        <li class="news-item">
+          <span class="news-date">2026.12</span>
+          <span class="news-content "><span class="news-tag">AAAI 2027</span><strong>TrustLoco was accepted to AAAI 2027.</strong> I see this work as a step toward an artificial cerebellum for robots. Inspired by how people give more weight to sensory cues they can trust, our parkour policy uses reliable depth cues to anticipate obstacles and relies on proprioception when vision fails. On the Unitree Go2-W, TrustLoco achieved a state-of-the-art combination of agility and robustness in quadrupedal parkour, climbing 0.8 m platforms and clearing 0.9 m gaps even with partially degraded vision.</span>
+        </li>
+        <li class="news-item">
+          <span class="news-date">2026.09</span>
+          <span class="news-content ">I began my PhD at CASIA with <a href="https://people.ucas.ac.cn/~zhaodongbin?language=en" target="_blank" rel="noopener noreferrer">Prof. Dongbin Zhao</a>.</span>
+        </li></ul>
       </section>
 
       <!-- Selected Publications (First-Preview Style A Thumbnail Card Layout) -->
       <section id="publications" class="section">
         <div class="section-header">
           <h2>Publications</h2>
-          <div class="section-note" id="pub-note"></div>
+          <div class="section-note" id="pub-note">* Equal contribution · † Corresponding author · ‡ Project leader</div>
         </div>
-        <div class="pub-list" id="pub-list"></div>
+        <div class="pub-list" id="pub-list">
+        <article class="pub-card">
+          <a class="pub-thumb-btn" href="assets/papers/trustloco-framework.png">
+            <span class="pub-venue-pill">AAAI 2027</span>
+            <img src="assets/papers/trustloco-framework.png" alt="TrustLoco: Robust Quadrupedal Parkour via Trust-Aware Vision-Proprioception Fusion" loading="lazy">
+          </a>
+
+          <div class="pub-body">
+            <h3 class="pub-title">TrustLoco: Robust Quadrupedal Parkour via Trust-Aware Vision-Proprioception Fusion</h3>
+            <p class="pub-authors"><span class="me">Shengqian Chen<sup>*‡</sup></span>, <span>Zijie Zhao<sup>*</sup></span>, <span>Xiaoxu Wang</span>, <span>Yuanheng Zhu</span>, <span>Dongbin Zhao</span></p>
+            <p class="pub-venue-full">AAAI Conference on Artificial Intelligence (AAAI), 2027.</p>
+            <p id="paper-details-0" class="pub-tldr">TrustLoco trains a single parkour policy to exploit reliable depth regions under partial visual corruption and fall back to proprioception when vision becomes unusable.</p>
+            <div class="pub-actions"><a class="pub-btn" href="https://shengqianchen.github.io/TrustLoco/" target="_blank" rel="noopener noreferrer">Project Page</a><a class="pub-btn" href="https://github.com/ShengqianChen/TrustLoco" target="_blank" rel="noopener noreferrer">Code</a></div>
+
+          </div>
+        </article>
+        <article class="pub-card">
+          <a class="pub-thumb-btn" href="assets/papers/superdexgen-arxiv.png">
+            <span class="pub-venue-pill">RA-L · Submitted</span>
+            <img src="assets/papers/superdexgen-arxiv.png" alt="SuperDexGen: Generating Dexterous Manipulation Demonstrations from Egocentric Human Videos via Hand-Object Tracking and Contact-Guided Curriculum Learning" loading="lazy">
+          </a>
+
+          <div class="pub-body">
+            <h3 class="pub-title">SuperDexGen: Generating Dexterous Manipulation Demonstrations from Egocentric Human Videos via Hand-Object Tracking and Contact-Guided Curriculum Learning</h3>
+            <p class="pub-authors"><span>Yixuan Li</span>, <span>Huangrui Li</span>, <span>Yongxin Liang</span>, <span>Yuhui Chen</span>, <span class="me">Shengqian Chen</span>, <span>Ziheng Wang</span>, <span>Jian Su</span>, <span>Haoran Li<sup>†</sup></span>, <span>Dongbin Zhao<sup>†</sup></span></p>
+            <p class="pub-venue-full">Submitted to IEEE Robotics and Automation Letters (RA-L).</p>
+            <p id="paper-details-1" class="pub-tldr">A π₀.₅ policy fine-tuned on SuperDexGen demonstrations achieved a <strong>36.88% zero-shot success rate</strong> across eight dexterous manipulation tasks on a real robot.</p>
+            <div class="pub-actions"><a class="pub-btn" href="https://arxiv.org/abs/2612.22349" target="_blank" rel="noopener noreferrer">Paper</a><a class="pub-btn" href="https://superdexgen-project.pages.dev/" target="_blank" rel="noopener noreferrer">Project Page</a></div>
+
+
+          </div>
+        </article>
+        <article class="pub-card">
+          <a class="pub-thumb-btn" href="assets/papers/seqwm.png">
+            <span class="pub-venue-pill">ICLR 2026</span>
+            <img src="assets/papers/seqwm.png" alt="Empowering Multi-Robot Cooperation via Sequential World Models" loading="lazy">
+          </a>
+
+          <div class="pub-body">
+            <h3 class="pub-title">Empowering Multi-Robot Cooperation via Sequential World Models</h3>
+            <p class="pub-authors"><span>Zijie Zhao</span>, <span>Honglei Guo</span>, <span class="me">Shengqian Chen</span>, <span>Kaixuan Xu</span>, <span>Bo Jiang</span>, <span>Yuanheng Zhu</span>, <span>Dongbin Zhao</span></p>
+            <p class="pub-venue-full">International Conference on Learning Representations (ICLR), 2026.</p>
+            <p id="paper-details-2" class="pub-tldr">SeqWM decomposes joint dynamics into sequential agent-wise models, enabling the emergence of advanced cooperative behaviors and achieving successful deployment on physical robot systems.</p>
+            <div class="pub-actions"><a class="pub-btn" href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/16415eed5a0a121bfce79924db05d3fe-Abstract-Conference.html" target="_blank" rel="noopener noreferrer">Paper</a><a class="pub-btn" href="https://zhaozijie2022.github.io/seqwm/" target="_blank" rel="noopener noreferrer">Project Page</a><a class="pub-btn" href="https://github.com/zhaozijie2022/seqwm" target="_blank" rel="noopener noreferrer">Code</a></div>
+
+
+          </div>
+        </article>
+        <article class="pub-card">
+          <a class="pub-thumb-btn" href="assets/papers/locowm.png">
+            <span class="pub-venue-pill">ICLR 2027 · Submitted</span>
+            <img src="assets/papers/locowm.png" alt="LocoWM: High-Precision Locomotion through World-Model-Guided Residual Adaptation" loading="lazy">
+          </a>
+
+          <div class="pub-body">
+            <h3 class="pub-title">LocoWM: High-Precision Locomotion through World-Model-Guided Residual Adaptation</h3>
+            <p class="pub-authors"><span>Zijie Zhao<sup>*</sup></span>, <span class="me">Shengqian Chen<sup>*</sup></span>, <span>Xiaoxu Wang</span>, <span>Han Jiang</span>, <span>Yuanheng Zhu</span>, <span>Dongbin Zhao</span></p>
+            <p class="pub-venue-full">Submitted to the International Conference on Learning Representations (ICLR), 2027.</p>
+            <p id="paper-details-3" class="pub-tldr">We introduce LocoWM, which uses an action-conditioned world model to turn reactive residual control into preactive control for precise robot locomotion.</p>
+            <div class="pub-actions"><a class="pub-btn" href="https://arxiv.org/abs/2609.39179" target="_blank" rel="noopener noreferrer">Paper</a><a class="pub-btn" href="https://zhaozijie2022.github.io/locowm/" target="_blank" rel="noopener noreferrer">Project Page</a><a class="pub-btn" href="https://github.com/zhaozijie2022/locowm" target="_blank" rel="noopener noreferrer">Code</a></div>
+
+          </div>
+        </article></div>
       </section>
 
       <!-- Awards & Honors -->
@@ -71,7 +169,31 @@
           <h2>Awards</h2>
           <div class="section-note" id="awards-note"></div>
         </div>
-        <ul class="awards-list" id="awards-list"></ul>
+        <ul class="awards-list" id="awards-list">
+        <li class="award-item ">
+          <span class="award-year">2026</span>
+          <div class="award-body">
+
+            <span class="award-title">Outstanding Graduate</span>
+            <span class="award-org">Tianjin University</span>
+          </div>
+        </li>
+        <li class="award-item ">
+          <span class="award-year">2023</span>
+          <div class="award-body">
+            <span class="award-badge" data-medal="silver">Silver ×4</span>
+            <span class="award-title">CCPC / ICPC contests</span>
+            <span class="award-org">Harbin, Qinhuangdao, Hangzhou and Shenyang</span>
+          </div>
+        </li>
+        <li class="award-item ">
+          <span class="award-year">2023</span>
+          <div class="award-body">
+            <span class="award-badge" data-medal="bronze">Bronze</span>
+            <span class="award-title">ICPC Asia Regional Final</span>
+
+          </div>
+        </li></ul>
       </section>
 
       <!-- Open-Source Projects -->
@@ -80,7 +202,17 @@
           <h2>Projects</h2>
           <div class="section-note" id="proj-note"></div>
         </div>
-        <div class="proj-grid" id="proj-list"></div>
+        <div class="proj-grid" id="proj-list">
+        <article class="proj-card ">
+          <div class="proj-head"><a class="proj-name" href="https://shengqianchen.github.io/TrustLoco/" target="_blank" rel="noopener noreferrer">TrustLoco</a><span class="proj-tag">AAAI 2027</span></div>
+          <p class="proj-desc">TrustLoco uses reliable depth cues to guide a wheeled quadruped and falls back on proprioception when vision fails. Explore the training code and watch the Unitree Go2-W climb platforms and clear gaps.</p>
+          <div class="pub-actions"><a class="pub-btn" href="https://shengqianchen.github.io/TrustLoco/" target="_blank" rel="noopener noreferrer">Project Page</a><a class="pub-btn" href="https://github.com/ShengqianChen/TrustLoco" target="_blank" rel="noopener noreferrer">Code</a></div>
+        </article>
+        <article class="proj-card ">
+          <div class="proj-head"><a class="proj-name" href="https://github.com/ShengqianChen/DreamWaQ_Go2W" target="_blank" rel="noopener noreferrer">DreamWaQ for Unitree Go2-W</a><span class="proj-tag">★ 138 on GitHub</span></div>
+          <p class="proj-desc">To my knowledge, this was the first open-source project on GitHub to demonstrate a learned locomotion policy on a physical wheeled quadruped. I deployed the policy on the Unitree Go2-W and released the training code, deployment code, and videos of the robot traversing stairs, grass, and rocky terrain.</p>
+          <div class="pub-actions"><a class="pub-btn" href="https://github.com/ShengqianChen/DreamWaQ_Go2W#-real-robot-demos" target="_blank" rel="noopener noreferrer">Robot Demos</a><a class="pub-btn" href="https://github.com/ShengqianChen/DreamWaQ_Go2W" target="_blank" rel="noopener noreferrer">Code</a></div>
+        </article></div>
       </section>
 
       <!-- Education / Service / Misc -->
@@ -88,12 +220,42 @@
         <div class="section-header">
           <h2>Experience</h2>
         </div>
-        <ul class="misc-list" id="misc-list"></ul>
+        <ul class="misc-list" id="misc-list"><li class="">
+          <img class="institution-logo" src="assets/institutions/casia.png" alt="" width="44" height="44">
+          <div class="experience-info">
+            <h3>Institute of Automation, Chinese Academy of Sciences</h3>
+            <div class="experience-role">
+              <span>PhD Student</span>
+              <span class="experience-advisor">Advised by <a href="https://people.ucas.ac.cn/~zhaodongbin?language=en" target="_blank" rel="noopener noreferrer">Prof. Dongbin Zhao</a></span>
+            </div>
+          </div>
+          <span class="experience-dates">Sep 2026 – Present</span>
+        </li><li class="">
+          <img class="institution-logo" src="assets/institutions/li.png" alt="" width="44" height="44">
+          <div class="experience-info">
+            <h3>Li Auto</h3>
+            <div class="experience-role">
+              <span>Robotics Research Intern</span>
+
+            </div>
+          </div>
+          <span class="experience-dates">Jun 2026 – Nov 2026</span>
+        </li><li class="">
+          <img class="institution-logo" src="assets/institutions/tju.png" alt="" width="44" height="44">
+          <div class="experience-info">
+            <h3>Tianjin University</h3>
+            <div class="experience-role">
+              <span>Bachelor’s degree in Computer Science and Technology</span>
+              <span class="experience-advisor">Advised by <a href="https://tns-yuq.github.io/" target="_blank" rel="noopener noreferrer">Prof. Qiang Yu</a></span>
+            </div>
+          </div>
+          <span class="experience-dates">Sep 2022 – Jul 2026</span>
+        </li></ul>
       </section>
     </main>
 
     <footer class="site-footer">
-      <span id="footer-left"></span>
+      <span id="footer-left">© 2026 Shengqian Chen · CASIA</span>
       <span id="footer-right"></span>
     </footer>
   </div>
@@ -103,12 +265,12 @@
     <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
     <figure class="lightbox-content">
       <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close">×</button>
-      <img id="lightbox-img" src="" alt="" />
+      <img id="lightbox-img" alt="" />
       <figcaption id="lightbox-caption"></figcaption>
     </figure>
   </div>
 
   <script src="data.js?v=biological-intelligence"></script>
-  <script src="app.js?v=superdexgen-zero-shot"></script>
+  <script src="app.js?v=bilingual"></script>
 </body>
 </html>
