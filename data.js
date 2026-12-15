@@ -1,0 +1,217 @@
+// Academic homepage content. Paper thumbnails are stored in assets/papers/.
+window.SITE_DATA = {
+  "advisorPages": {
+    "Dongbin Zhao": "https://people.ucas.ac.cn/~zhaodongbin?language=en",
+    "Qiang Yu": "https://tns-yuq.github.io/"
+  },
+  "profile": {
+    "name": "Shengqian Chen",
+    "selfAuthorName": "Shengqian Chen",
+    "affiliation": "Institute of Automation, Chinese Academy of Sciences (CASIA)",
+    "location": "Beijing, China",
+    "avatar": "assets/shengqian-chen.jpg",
+    "motto": "知者行之使，行者知之成。",
+    "bio": [
+      {
+        "text": "I am a PhD student at CASIA, where I am fortunate to be advised by Prof. Dongbin Zhao."
+      },
+      {
+        "text": "I earned my bachelor’s degree in 2026 at Tianjin University, where Prof. Qiang Yu advised my undergraduate research."
+      },
+      {
+        "boldLead": "My life’s goal is to achieve true intelligence.",
+        "text": "I want to understand how humans and other living organisms learn, reason, and adapt so I can build AI systems that do the same."
+      },
+      {
+        "text": "If you share this goal, I’d love to work with you, whatever your field. I have no preference about authorship order. What matters to me is what we can learn from each other and whether we can make a breakthrough together on a fundamental problem."
+      }
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "icon": "assets/icons/github.svg",
+        "url": "https://github.com/ShengqianChen"
+      },
+      {
+        "label": "WeChat",
+        "icon": "assets/icons/wechat.svg",
+        "qrImage": "assets/wechat-qr.png"
+      },
+      {
+        "label": "Email",
+        "icon": "assets/icons/envelope-fill.svg",
+        "url": "mailto:Chen_Sq8917@163.com"
+      }
+    ]
+  },
+  "news": [
+    {
+      "date": "2026.12",
+      "tag": "AAAI 2027",
+      "boldLead": "TrustLoco was accepted to AAAI 2027.",
+      "text": "I see this work as a step toward an artificial cerebellum for robots. Inspired by how people give more weight to sensory cues they can trust, our parkour policy uses reliable depth cues to anticipate obstacles and relies on proprioception when vision fails. On the Unitree Go2-W, TrustLoco achieved a state-of-the-art combination of agility and robustness in quadrupedal parkour, climbing 0.8 m platforms and clearing 0.9 m gaps even with partially degraded vision."
+    },
+    {
+      "date": "2026.09",
+      "text": "I began my PhD at CASIA with Prof. Dongbin Zhao."
+    }
+  ],
+  "publicationsNote": "* Equal contribution · † Corresponding author · ‡ Project leader",
+  "publications": [
+    {
+      "id": "trustloco",
+      "featured": true,
+      "badge": "AAAI 2027",
+      "venue": "AAAI Conference on Artificial Intelligence (AAAI), 2027.",
+      "title": "TrustLoco: Robust Quadrupedal Parkour via Trust-Aware Vision-Proprioception Fusion",
+      "authors": [
+        "Shengqian Chen*‡",
+        "Zijie Zhao*",
+        "Xiaoxu Wang",
+        "Yuanheng Zhu",
+        "Dongbin Zhao"
+      ],
+      "tldr": "TrustLoco trains a single parkour policy to exploit reliable depth regions under partial visual corruption and fall back to proprioception when vision becomes unusable.",
+      "thumbnail": "assets/papers/trustloco-framework.png",
+      "links": {
+        "project": "https://shengqianchen.github.io/TrustLoco/",
+        "code": "https://github.com/ShengqianChen/TrustLoco"
+      },
+      "bibtex": ""
+    },
+    {
+      "badge": "RA-L",
+      "status": "Submitted",
+      "title": "SuperDexGen: Generating Dexterous Manipulation Demonstrations from Egocentric Human Videos via Hand-Object Tracking and Contact-Guided Curriculum Learning",
+      "venue": "Submitted to IEEE Robotics and Automation Letters (RA-L).",
+      "tldr": "A π₀.₅ policy fine-tuned on SuperDexGen demonstrations achieved a **36.88% zero-shot success rate** across eight dexterous manipulation tasks on a real robot.",
+      "authors": [
+        "Yixuan Li",
+        "Huangrui Li",
+        "Yongxin Liang",
+        "Yuhui Chen",
+        "Shengqian Chen",
+        "Ziheng Wang",
+        "Jian Su",
+        "Haoran Li†",
+        "Dongbin Zhao†"
+      ],
+      "thumbnail": "assets/papers/superdexgen-arxiv.png",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.22349",
+        "project": "https://superdexgen-project.pages.dev/"
+      },
+      "bibtex": "@misc{li2026superdexgen,\n  title = {{SuperDexGen}: Generating Dexterous Manipulation Demonstrations from Egocentric Human Videos via Hand-Object Tracking and Contact-Guided Curriculum Learning},\n  author = {Li, Yixuan and Li, Huangrui and Liang, Yongxin and Chen, Yuhui and Chen, Shengqian and Wang, Ziheng and Su, Jian and Li, Haoran and Zhao, Dongbin},\n  year = {2026},\n  eprint = {2612.22349},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.RO},\n  url = {https://arxiv.org/abs/2612.22349}\n}"
+    },
+    {
+      "featured": false,
+      "badge": "ICLR 2026",
+      "venue": "International Conference on Learning Representations (ICLR), 2026.",
+      "status": "",
+      "title": "Empowering Multi-Robot Cooperation via Sequential World Models",
+      "authors": [
+        "Zijie Zhao",
+        "Honglei Guo",
+        "Shengqian Chen",
+        "Kaixuan Xu",
+        "Bo Jiang",
+        "Yuanheng Zhu",
+        "Dongbin Zhao"
+      ],
+      "tldr": "SeqWM decomposes joint dynamics into sequential agent-wise models, enabling the emergence of advanced cooperative behaviors and achieving successful deployment on physical robot systems.",
+      "thumbnail": "assets/papers/seqwm.png",
+      "links": {
+        "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/16415eed5a0a121bfce79924db05d3fe-Abstract-Conference.html",
+        "code": "https://github.com/zhaozijie2022/seqwm",
+        "project": "https://zhaozijie2022.github.io/seqwm/"
+      },
+      "bibtex": "@inproceedings{zhao2026seqwm,\n  title = {Empowering Multi-Robot Cooperation via Sequential World Models},\n  author = {Zhao, Zijie and Guo, Honglei and Chen, Shengqian and Xu, Kaixuan and Jiang, Bo and Zhu, Yuanheng and Zhao, Dongbin},\n  booktitle = {International Conference on Learning Representations},\n  year = {2026}\n}"
+    },
+    {
+      "featured": false,
+      "badge": "ICLR 2027",
+      "status": "Submitted",
+      "venue": "Submitted to the International Conference on Learning Representations (ICLR), 2027.",
+      "title": "LocoWM: High-Precision Locomotion through World-Model-Guided Residual Adaptation",
+      "authors": [
+        "Zijie Zhao*",
+        "Shengqian Chen*",
+        "Xiaoxu Wang",
+        "Han Jiang",
+        "Yuanheng Zhu",
+        "Dongbin Zhao"
+      ],
+      "tldr": "We introduce LocoWM, which uses an action-conditioned world model to turn reactive residual control into preactive control for precise robot locomotion.",
+      "thumbnail": "assets/papers/locowm.png",
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.39179",
+        "code": "https://github.com/zhaozijie2022/locowm",
+        "project": "https://zhaozijie2022.github.io/locowm/"
+      },
+      "bibtex": ""
+    }
+  ],
+  "awards": [
+    {
+      "year": "2026",
+      "title": "Outstanding Graduate",
+      "org": "Tianjin University"
+    },
+    {
+      "year": "2023",
+      "badge": "Silver ×4",
+      "medal": "silver",
+      "title": "CCPC / ICPC contests",
+      "org": "Harbin, Qinhuangdao, Hangzhou and Shenyang"
+    },
+    {
+      "year": "2023",
+      "badge": "Bronze",
+      "medal": "bronze",
+      "title": "ICPC Asia Regional Final"
+    }
+  ],
+  "projects": [
+    {
+      "name": "TrustLoco",
+      "publicationId": "trustloco",
+      "tag": "AAAI 2027",
+      "description": "TrustLoco uses reliable depth cues to guide a wheeled quadruped and falls back on proprioception when vision fails. Explore the training code and watch the Unitree Go2-W climb platforms and clear gaps."
+    },
+    {
+      "name": "DreamWaQ for Unitree Go2-W",
+      "tag": "★ 138 on GitHub",
+      "links": {
+        "code": "https://github.com/ShengqianChen/DreamWaQ_Go2W",
+        "demos": "https://github.com/ShengqianChen/DreamWaQ_Go2W#-real-robot-demos"
+      },
+      "description": "To my knowledge, this was the first open-source project on GitHub to demonstrate a learned locomotion policy on a physical wheeled quadruped. I deployed the policy on the Unitree Go2-W and released the training code, deployment code, and videos of the robot traversing stairs, grass, and rocky terrain."
+    }
+  ],
+  "misc": [
+    {
+      "logo": "assets/institutions/casia.png",
+      "institution": "Institute of Automation, Chinese Academy of Sciences",
+      "dates": "Sep 2026 – Present",
+      "text": "PhD Student",
+      "advisor": "Prof. Dongbin Zhao"
+    },
+    {
+      "logo": "assets/institutions/li.png",
+      "institution": "Li Auto",
+      "dates": "Jun 2026 – Nov 2026",
+      "text": "Robotics Research Intern"
+    },
+    {
+      "logo": "assets/institutions/tju.png",
+      "institution": "Tianjin University",
+      "dates": "Sep 2022 – Jul 2026",
+      "text": "Bachelor’s degree in Computer Science and Technology",
+      "advisor": "Prof. Qiang Yu"
+    }
+  ],
+  "footer": {
+    "left": "© 2026 Shengqian Chen · CASIA",
+    "right": ""
+  }
+};

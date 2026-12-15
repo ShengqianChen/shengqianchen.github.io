@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shengqian Chen</title>
+  <meta name="description" content="Shengqian Chen - Institute of Automation, Chinese Academy of Sciences (CASIA)" />
+  <link rel="stylesheet" href="style.css?v=larger-motto" />
+</head>
+<body>
+  <!-- Sticky Minimal Navigation -->
+  <header class="site-nav-bar">
+    <div class="site-nav-inner">
+      <a class="nav-brand" href="#top" id="nav-name">Shengqian Chen</a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#news">News</a>
+        <a href="#publications">Publications</a>
+        <a href="#awards">Awards</a>
+        <a href="#projects">Projects</a>
+        <a href="#misc">Experience</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page" id="top">
+    <main>
+      <!-- Profile / About -->
+      <section id="about" class="hero">
+        <div class="hero-text">
+          <h1 class="hero-name" id="profile-name">Shengqian Chen</h1>
+          <p class="hero-affiliation" id="profile-affiliation"></p>
+          <p class="hero-location" id="profile-location"></p>
+
+          <div class="hero-bio" id="profile-bio"></div>
+          <p class="hero-motto" id="profile-motto"></p>
+
+          <div class="hero-links" id="profile-links"></div>
+        </div>
+
+        <div class="hero-photo-wrap">
+          <img
+            id="profile-avatar"
+            class="hero-photo"
+            alt="Shengqian Chen"
+            loading="eager"
+          />
+        </div>
+      </section>
+
+      <!-- News -->
+      <section id="news" class="section">
+        <div class="section-header">
+          <h2>News</h2>
+        </div>
+        <ul class="news-list" id="news-list"></ul>
+      </section>
+
+      <!-- Selected Publications (First-Preview Style A Thumbnail Card Layout) -->
+      <section id="publications" class="section">
+        <div class="section-header">
+          <h2>Publications</h2>
+          <div class="section-note" id="pub-note"></div>
+        </div>
+        <div class="pub-list" id="pub-list"></div>
+      </section>
+
+      <!-- Awards & Honors -->
+      <section id="awards" class="section">
+        <div class="section-header">
+          <h2>Awards</h2>
+          <div class="section-note" id="awards-note"></div>
+        </div>
+        <ul class="awards-list" id="awards-list"></ul>
+      </section>
+
+      <!-- Open-Source Projects -->
+      <section id="projects" class="section">
+        <div class="section-header">
+          <h2>Projects</h2>
+          <div class="section-note" id="proj-note"></div>
+        </div>
+        <div class="proj-grid" id="proj-list"></div>
+      </section>
+
+      <!-- Education / Service / Misc -->
+      <section id="misc" class="section">
+        <div class="section-header">
+          <h2>Experience</h2>
+        </div>
+        <ul class="misc-list" id="misc-list"></ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span id="footer-left"></span>
+      <span id="footer-right"></span>
+    </footer>
+  </div>
+
+  <!-- Lightbox Modal for Paper Thumbnails -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Figure Preview">
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <figure class="lightbox-content">
+      <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close">×</button>
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="data.js?v=biological-intelligence"></script>
+  <script src="app.js?v=superdexgen-zero-shot"></script>
+</body>
+</html>
