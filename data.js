@@ -2,7 +2,8 @@
 window.SITE_DATA = {
   "advisorPages": {
     "Dongbin Zhao": "https://people.ucas.ac.cn/~zhaodongbin?language=en",
-    "Qiang Yu": "https://tns-yuq.github.io/"
+    "Qiang Yu": "https://tns-yuq.github.io/",
+    "Haitao Li": "https://come.tju.edu.cn/info/1624/7038.htm"
   },
   "profile": {
     "name": "Shengqian Chen",
@@ -16,7 +17,7 @@ window.SITE_DATA = {
         "text": "I am a PhD student at CASIA, where I am fortunate to be advised by Prof. Dongbin Zhao."
       },
       {
-        "text": "I earned my bachelor’s degree in 2026 at Tianjin University, where Prof. Qiang Yu advised my undergraduate research."
+        "text": "I earned my bachelor’s degree in 2026 at Tianjin University, where Prof. Qiang Yu and Prof. Haitao Li advised my undergraduate research."
       },
       {
         "boldLead": "My life’s goal is to achieve true intelligence.",
@@ -214,7 +215,7 @@ window.SITE_DATA = {
       "institution": "Tianjin University",
       "dates": "Sep 2022 – Jul 2026",
       "text": "Bachelor’s degree in Computer Science and Technology",
-      "advisor": "Prof. Qiang Yu"
+      "advisor": "Prof. Qiang Yu and Prof. Haitao Li"
     }
   ],
   "footer": {
