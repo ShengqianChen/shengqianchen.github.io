@@ -67,17 +67,24 @@ window.SITE_DATA = {
       "authors": [
         "Shengqian Chen*‡",
         "Zijie Zhao*",
+        "Jifan Liu*",
         "Xiaoxu Wang",
-        "Yuanheng Zhu",
-        "Dongbin Zhao"
+        "En Wang",
+        "Zhonghong Ye",
+        "Yuanheng Zhu†",
+        "Dongbin Zhao†",
+        "Guoxiong Wu",
+        "Chenfei Wang",
+        "Yifei Zhan"
       ],
       "tldr": "TrustLoco trains a single parkour policy to exploit reliable depth regions under partial visual corruption and fall back to proprioception when vision becomes unusable.",
       "thumbnail": "assets/papers/trustloco-framework.png",
       "links": {
+        "paper": "https://arxiv.org/abs/2612.23745",
         "project": "https://shengqianchen.github.io/TrustLoco/",
         "code": "https://github.com/ShengqianChen/TrustLoco"
       },
-      "bibtex": ""
+      "bibtex": "@inproceedings{chen2027trustloco,\n  title     = {{TrustLoco}: Robust Quadrupedal Parkour via Trust-Aware Vision-Proprioception Fusion},\n  author    = {Chen, Shengqian and Zhao, Zijie and Liu, Jifan and Wang, Xiaoxu and Wang, En and Ye, Zhonghong and Zhu, Yuanheng and Zhao, Dongbin and Wu, Guoxiong and Wang, Chenfei and Zhan, Yifei},\n  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},\n  year      = {2027},\n  eprint    = {2612.23745},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.RO},\n  url       = {https://arxiv.org/abs/2612.23745}\n}"
     },
     {
       "badge": "RA-L",
