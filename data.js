@@ -42,6 +42,11 @@ window.SITE_DATA = {
         "label": "Email",
         "icon": "assets/icons/envelope-fill.svg",
         "url": "mailto:Chen_Sq8917@163.com"
+      },
+      {
+        "label": "+86 133 2977 0933",
+        "icon": "assets/icons/telephone-fill.svg",
+        "url": "tel:+8613329770933"
       }
     ]
   },
