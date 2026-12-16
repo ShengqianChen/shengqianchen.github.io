@@ -188,6 +188,31 @@ a:hover {
   transition: background-color 140ms ease, color 140ms ease;
 }
 
+.contact-value {
+  font-weight: 400;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 1090px) {
+  .hero-links {
+    display: grid;
+    max-width: 530px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .contact-label {
+    min-width: 54px;
+    text-align: left;
+  }
+}
+
+@media (max-width: 764px) {
+  .hero-links {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 340px;
+  }
+}
+
 .qr-trigger {
   border: 0;
   cursor: pointer;

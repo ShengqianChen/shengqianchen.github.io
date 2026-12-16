@@ -24,27 +24,32 @@ window.SITE_DATA = {
         "text": "I want to understand how humans and other living organisms learn, reason, and adapt so I can build AI systems that do the same."
       },
       {
-        "text": "If you share this goal, I’d love to work with you, whatever your field. I have no preference about authorship order. What matters to me is what we can learn from each other and whether we can make a breakthrough together on a fundamental problem."
+        "boldLead": "If you share this goal, I’d love to work with you, whatever your field.",
+        "text": "I have no preference about authorship order. What matters to me is what we can learn from each other and whether we can make a breakthrough together on a fundamental problem."
       }
     ],
     "links": [
       {
         "label": "GitHub",
+        "value": "ShengqianChen",
         "icon": "assets/icons/github.svg",
         "url": "https://github.com/ShengqianChen"
       },
       {
         "label": "WeChat",
+        "value": "Lelucermaire",
         "icon": "assets/icons/wechat.svg",
         "qrImage": "assets/wechat-qr.png"
       },
       {
         "label": "Email",
+        "value": "Chen_Sq8917@163.com",
         "icon": "assets/icons/envelope-fill.svg",
         "url": "mailto:Chen_Sq8917@163.com"
       },
       {
-        "label": "+86 133 2977 0933",
+        "label": "Phone",
+        "value": "+86 133 2977 0933",
         "icon": "assets/icons/telephone-fill.svg",
         "url": "tel:+8613329770933"
       }

@@ -64,12 +64,15 @@
   document.getElementById("profile-links").innerHTML = p.links
     .map((item, index) => {
       const label = escapeHtml(item.label);
+      const contact = item.value
+        ? `<span class="contact-label">${label}:</span> <span class="contact-value">${escapeHtml(item.value)}</span>`
+        : label;
       const icon = item.icon
         ? `<img src="${escapeHtml(item.icon)}" width="16" height="16" alt="">`
         : "";
       if (item.qrImage) {
         const id = `contact-qr-${index}`;
-        return `<button type="button" class="hero-link-chip qr-trigger" popovertarget="${id}">${icon}${label}</button>
+        return `<button type="button" class="hero-link-chip qr-trigger" popovertarget="${id}">${icon}${contact}</button>
           <div popover id="${id}" class="qr-panel" role="dialog" aria-label="${label} QR code">
             <button type="button" class="qr-close" popovertarget="${id}" popovertargetaction="hide" aria-label="Close">×</button>
             <img src="${escapeHtml(item.qrImage)}" alt="Scan this QR code to add me on ${label}">
@@ -78,7 +81,7 @@
       if (item.url) {
         const isExternal = /^https?:\/\//i.test(item.url);
         const target = isExternal ? ' target="_blank" rel="noopener noreferrer"' : "";
-        return `<a class="hero-link-chip" href="${escapeHtml(item.url)}"${target}>${icon}${label}</a>`;
+        return `<a class="hero-link-chip" href="${escapeHtml(item.url)}"${target}>${icon}${contact}</a>`;
       }
       return `<span class="hero-link-tbd">${escapeHtml(item.placeholderLabel || item.label)}</span>`;
     })
