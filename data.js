@@ -147,9 +147,9 @@ window.SITE_DATA = {
     },
     {
       "featured": false,
-      "badge": "ICLR 2027",
+      "badge": "ICML 2027",
       "status": "Submitted",
-      "venue": "Submitted to the International Conference on Learning Representations (ICLR), 2027.",
+      "venue": "Submitted to the International Conference on Machine Learning (ICML), 2027.",
       "title": "LocoWM: High-Precision Locomotion through World-Model-Guided Residual Adaptation",
       "authors": [
         "Zijie Zhao*",
