@@ -14,10 +14,10 @@ window.SITE_DATA = {
     "motto": "知者行之使，行者知之成。",
     "bio": [
       {
-        "text": "I am a PhD student at CASIA, where I am fortunate to be advised by Prof. Dongbin Zhao."
+        "text": "I am a PhD student at CASIA, where I am fortunate to be advised by Prof. Dongbin Zhao. My recent work uses reinforcement learning to teach robots to move over uneven terrain and manipulate objects with dexterous hands."
       },
       {
-        "text": "I earned my bachelor’s degree in 2026 at Tianjin University, where Prof. Qiang Yu and Prof. Haitao Li advised my undergraduate research."
+        "text": "I earned my bachelor’s degree in Computer Science and Technology from Tianjin University in 2026. Prof. Qiang Yu and Prof. Haitao Li advised my undergraduate research."
       },
       {
         "boldLead": "My life’s goal is to achieve true intelligence.",
@@ -60,11 +60,11 @@ window.SITE_DATA = {
       "date": "2026.12",
       "tag": "AAAI 2027",
       "boldLead": "TrustLoco was accepted to AAAI 2027.",
-      "text": "I see this work as a step toward an artificial cerebellum for robots. Inspired by how people give more weight to sensory cues they can trust, our parkour policy uses reliable depth cues to anticipate obstacles and relies on proprioception when vision fails. On the Unitree Go2-W, TrustLoco achieved a state-of-the-art combination of agility and robustness in quadrupedal parkour, climbing 0.8 m platforms and clearing 0.9 m gaps even with partially degraded vision."
+      "text": "I see TrustLoco as a step toward an artificial cerebellum for robots. Inspired by how people weigh sensory cues by reliability, we trained a single policy to use depth measurements it can trust and fall back on proprioception when vision fails. On the Unitree Go2-W, it achieved a state-of-the-art combination of agility and robustness in quadrupedal parkour."
     },
     {
       "date": "2026.09",
-      "text": "I began my PhD at CASIA with Prof. Dongbin Zhao."
+      "text": "I joined the direct-entry PhD program at CASIA under the supervision of Prof. Dongbin Zhao."
     }
   ],
   "publicationsNote": "* Equal contribution · † Corresponding author · ‡ Project leader",
@@ -176,6 +176,11 @@ window.SITE_DATA = {
       "org": "Tianjin University"
     },
     {
+      "year": "2022–26",
+      "title": "Merit Student and Outstanding Student Leader",
+      "org": "Tianjin University"
+    },
+    {
       "year": "2023",
       "badge": "Silver ×4",
       "medal": "silver",
@@ -194,16 +199,26 @@ window.SITE_DATA = {
       "name": "TrustLoco",
       "publicationId": "trustloco",
       "tag": "AAAI 2027",
-      "description": "TrustLoco uses reliable depth cues to guide a wheeled quadruped and falls back on proprioception when vision fails. Explore the training code and watch the Unitree Go2-W climb platforms and clear gaps."
+      "description": "During my internship at Li Auto, I developed and tested TrustLoco on the Unitree Go2-W. With partially degraded vision, the robot climbed a 0.8 m platform and cleared a 0.9 m gap. We also tested the policy on a continuous outdoor route of about 500 m."
     },
     {
       "name": "DreamWaQ for Unitree Go2-W",
-      "tag": "★ 138 on GitHub",
+      "tag": "★ 142 on GitHub",
       "links": {
         "code": "https://github.com/ShengqianChen/DreamWaQ_Go2W",
         "demos": "https://github.com/ShengqianChen/DreamWaQ_Go2W#-real-robot-demos"
       },
-      "description": "To my knowledge, this was the first open-source project on GitHub to demonstrate a learned locomotion policy on a physical wheeled quadruped. I deployed the policy on the Unitree Go2-W and released the training code, deployment code, and videos of the robot traversing stairs, grass, and rocky terrain."
+      "description": "From March to July 2025, I trained a locomotion policy in Isaac Gym, transferred it across simulators, and deployed it on the Go2-W. To my knowledge, this was among the first open-source projects on GitHub to demonstrate learned locomotion across varied terrain on a physical wheeled quadruped."
+    },
+    {
+      "name": "Multimodal Whole-Body Control for Humanoids",
+      "tag": "Li Auto",
+      "description": "I helped lead the proposal for this Li Auto project and defined its technical scope, milestones, performance metrics, and acceptance criteria."
+    },
+    {
+      "name": "Agile Locomotion and Multimodal Decision-Making",
+      "tag": "NSFC",
+      "description": "I helped lead the successful proposal to the National Natural Science Foundation of China. The project studies how autonomous robots combine sensory information to coordinate decisions and move through unstructured environments."
     }
   ],
   "misc": [
@@ -211,14 +226,14 @@ window.SITE_DATA = {
       "logo": "assets/institutions/casia.png",
       "institution": "Institute of Automation, Chinese Academy of Sciences",
       "dates": "Sep 2026 – Present",
-      "text": "PhD Student",
+      "text": "PhD Student (Direct Entry)",
       "advisor": "Prof. Dongbin Zhao"
     },
     {
       "logo": "assets/institutions/li.png",
       "institution": "Li Auto",
       "dates": "Jun 2026 – Nov 2026",
-      "text": "Robotics Research Intern"
+      "text": "Algorithm Research Intern, Robotics Department"
     },
     {
       "logo": "assets/institutions/tju.png",
